@@ -363,6 +363,15 @@
           "enabled": true
         },
         {
+          "id": "1796184997243",
+          "title": "Internet Speed Test | Fast.com",
+          "href": "https://fast.com/",
+          "description": "How fast is your download speed? In seconds, FAST.com&#39;s simple Internet speed test will estimate your ISP speed.",
+          "icon": "/assets/favicon_1796185007609.png",
+          "useDefaultIcon": false,
+          "enabled": true
+        },
+        {
           "id": "1789382068411",
           "title": "SpeedTest by OpenSpeedTest™ HTML5 Internet Speed Test.",
           "href": "https://openspeedtest.com/",
@@ -467,15 +476,6 @@
           "href": "https://sublink.mdcg.dpdns.org/?url=https%3A%2F%2Fvllmnfnl741sly5.eduk.cc.cd%2Fs%2FeyJ1IjoiYnRiayIsImUiOjE3ODg2MTk2NTkyNDQsInMiOiI0MWQ5MzNlNzUyM2E2ZGFhIn0%3Fprotocol%3Ddefault",
           "description": "Convert and optimize your subscription links easily",
           "icon": "/assets/favicon_1794196765554.ico",
-          "useDefaultIcon": false,
-          "enabled": true
-        },
-        {
-          "id": "1796184997243",
-          "title": "Internet Speed Test | Fast.com",
-          "href": "https://fast.com/",
-          "description": "How fast is your download speed? In seconds, FAST.com&#39;s simple Internet speed test will estimate your ISP speed.",
-          "icon": "/assets/favicon_1796185007609.png",
           "useDefaultIcon": false,
           "enabled": true
         }
