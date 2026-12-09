@@ -333,6 +333,15 @@
           "icon": "https://www.google.com/s2/favicons?sz=128&domain=www.xiaohongshu.com",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "1796805687306",
+          "title": "TikTok - Make Your Day",
+          "href": "https://www.tiktok.com/",
+          "description": "",
+          "icon": "/assets/favicon_1796805689516.png",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
