@@ -819,6 +819,15 @@
         }
       ],
       "subCategories": []
+    },
+    {
+      "id": "1797670893554",
+      "title": "游戏",
+      "icon": "FolderKanban",
+      "description": "",
+      "enabled": true,
+      "items": [],
+      "subCategories": []
     }
   ]
 }
