@@ -835,6 +835,15 @@
           "icon": "/assets/favicon_1797671313863.png",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "1797671553263",
+          "title": "Modcraft",
+          "href": "https://www.modcraft.games/",
+          "description": "访问 www.modcraft.games",
+          "icon": "/assets/favicon_1797671560437.png",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
