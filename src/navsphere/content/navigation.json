@@ -826,7 +826,17 @@
       "icon": "FolderKanban",
       "description": "",
       "enabled": true,
-      "items": [],
+      "items": [
+        {
+          "id": "1797671277577",
+          "title": "3DM Mod",
+          "href": "https://mod.3dmgame.com/",
+          "description": "访问 mod.3dmgame.com",
+          "icon": "/assets/favicon_1797671313863.png",
+          "useDefaultIcon": false,
+          "enabled": true
+        }
+      ],
       "subCategories": []
     }
   ]
