@@ -616,6 +616,15 @@
           "icon": "/assets/favicon_1797670853462.png",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "1797670867427",
+          "title": "手机游戏下载-手机应用下载|GAMEGGG.COM（3G游戏网）",
+          "href": "https://m.gameggg.com/",
+          "description": "3G游戏网提供最新、最热门的手机游戏、手机应用免费下载，致力于为用户带来最好玩的手机游戏以及最好用的手机app，我们每天都会更新许多游戏和应用，保证你可以在这里找到自己需要的内容。",
+          "icon": "/assets/favicon_1797670872317.ico",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
