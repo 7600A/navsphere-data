@@ -607,6 +607,15 @@
           "icon": "/assets/favicon_1797670823382.png",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "1797670848191",
+          "title": "奇珀网-免费的手机游戏及电脑软件和电视应用下载平台",
+          "href": "https://m.7po.com/",
+          "description": "奇珀网小编为大家精心挑选了最热门、最有趣的手机游戏和电视应用及免费的电脑软件下载平台，无论是你想找动作、策略还是休闲游戏，这里一站式资源应有尽有，免费手游、电脑软件、电视TV应用等任你选择下载。各种手机游戏软件教程一应俱全，在奇珀网可以随时下载到官方最新版本，给用户最便捷的一站式绿色下载平台。",
+          "icon": "/assets/favicon_1797670853462.png",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
