@@ -598,6 +598,15 @@
           "icon": "/assets/favicon_1789450404156.png",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "1797670815030",
+          "title": "蜻蜓手游",
+          "href": "https://m.qt6.com/",
+          "description": "访问 m.qt6.com",
+          "icon": "/assets/favicon_1797670823382.png",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
