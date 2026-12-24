@@ -487,6 +487,15 @@
           "icon": "/assets/favicon_1794196765554.ico",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "1798116371131",
+          "title": "VPS*-DediOne.com",
+          "href": "https://dedione.com/clientarea.php?action=productdetails&id=19627",
+          "description": "",
+          "icon": "https://www.google.com/s2/favicons?sz=128&domain=dedione.com",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
