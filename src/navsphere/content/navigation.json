@@ -354,6 +354,15 @@
       "enabled": true,
       "items": [
         {
+          "id": "1798116371131",
+          "title": "VPS*-DediOne.com",
+          "href": "https://dedione.com/clientarea.php?action=productdetails&id=19627",
+          "description": "",
+          "icon": "https://www.google.com/s2/favicons?sz=128&domain=dedione.com",
+          "useDefaultIcon": false,
+          "enabled": true
+        },
+        {
           "id": "1785156577323",
           "title": "裤佬全球优选ip - 顶级分控管理系统",
           "href": "https://globalchooseip.pages.dev/",
@@ -485,15 +494,6 @@
           "href": "https://sublink.mdcg.dpdns.org/?url=https%3A%2F%2Fvllmnfnl741sly5.eduk.cc.cd%2Fs%2FeyJ1IjoiYnRiayIsImUiOjE3ODg2MTk2NTkyNDQsInMiOiI0MWQ5MzNlNzUyM2E2ZGFhIn0%3Fprotocol%3Ddefault",
           "description": "Convert and optimize your subscription links easily",
           "icon": "/assets/favicon_1794196765554.ico",
-          "useDefaultIcon": false,
-          "enabled": true
-        },
-        {
-          "id": "1798116371131",
-          "title": "VPS*-DediOne.com",
-          "href": "https://dedione.com/clientarea.php?action=productdetails&id=19627",
-          "description": "",
-          "icon": "https://www.google.com/s2/favicons?sz=128&domain=dedione.com",
           "useDefaultIcon": false,
           "enabled": true
         }
